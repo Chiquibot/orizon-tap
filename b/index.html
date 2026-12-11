@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b4fb3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ORIZON">
+<title>ORIZON TAP spike launcher</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" href="../icon-192.png">
+</head>
+<body style="font-family:system-ui,-apple-system,sans-serif;padding:24px 20px;max-width:560px;margin:0 auto;color:#1d2433">
+<h1 style="color:#1b4fb3;font-size:1.5rem">ORIZON TAP spike launcher</h1>
+<p>Add this page to your home screen, then open ORIZON from the new icon. The icon passes you straight on to the spike page on the staging app.</p>
+<p><a id="go" target="_top" href="https://script.google.com/macros/s/AKfycbx7KI6v96zv1xf7AxoYRHwGV2H9juzjI_f6KIeDIRmLbZ8r4Kj4Z7E3eDnRPZgetE1K/exec?app=spike" style="display:inline-block;min-height:44px;padding:10px 20px;border-radius:8px;background:#1b4fb3;color:#ffffff;font-weight:600;text-decoration:none">Open the spike page now</a></p>
+<script>
+(function () {
+  var standalone = navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+  if (standalone) {
+    location.replace('https://script.google.com/macros/s/AKfycbx7KI6v96zv1xf7AxoYRHwGV2H9juzjI_f6KIeDIRmLbZ8r4Kj4Z7E3eDnRPZgetE1K/exec?app=spike');
+  }
+})();
+</script>
+</body>
+</html>

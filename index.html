@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b4fb3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ORIZON">
+<title>ORIZON TAP spike</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="stylesheet" href="base.css">
+</head>
+<body data-app="SPIKE">
+<header class="brand">
+  <svg class="wordmark" viewBox="0 0 168 40" role="img" aria-label="ORIZON">
+    <rect class="accent" x="0" y="31" width="168" height="5" rx="2"></rect>
+    <text class="word" x="0" y="26">ORIZON</text>
+  </svg>
+</header>
+<div id="spike-app">
+<h1>ORIZON TAP spike</h1>
+<p class="lead">Loading the spike page...</p>
+</div>
+<script src="config.js"></script>
+<script src="preact.js"></script>
+<script src="spike-core.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js');
+  });
+}
+</script>
+</body>
+</html>
